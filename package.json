@@ -1,0 +1,47 @@
+{
+  "name": "gifflow",
+  "version": "1.0.0",
+  "description": "Modular Node.js backend for GifFlow project",
+  "homepage": "https://github.com/amirhossein-moloki/GifFlow#readme",
+  "bugs": {
+    "url": "https://github.com/amirhossein-moloki/GifFlow/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amirhossein-moloki/GifFlow.git"
+  },
+  "license": "ISC",
+  "author": "Amirhossein Moloki",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "module-alias": "^2.2.3",
+    "morgan": "^1.10.0",
+    "nodemon": "^3.1.11"
+  },
+  "_moduleAliases": {
+    "@root": ".",
+    "@src": "src",
+    "@config": "src/config",
+    "@core": "src/core",
+    "@modules": "src/modules",
+    "@api": "src/api",
+    "@middlewares": "src/middlewares",
+    "@utils": "src/utils",
+    "@controllers": "src/api/controllers",
+    "@models": "src/api/models",
+    "@services": "src/api/services",
+    "@routes": "src/api/routes"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
